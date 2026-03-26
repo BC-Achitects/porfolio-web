@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Proyecto | Cristhian Benitez</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body data-page="project-detail">
+    <div class="page-frame">
+      <header class="site-header">
+        <a class="site-title" href="./index.html">Cristhian Benitez</a>
+        <nav class="site-nav" aria-label="Navegaci&oacute;n principal">
+          <a href="./projects.html" aria-current="page">Proyectos</a>
+          <a href="./about.html">Sobre m&iacute;</a>
+          <a href="./contact.html">Contacto</a>
+        </nav>
+      </header>
+
+      <main id="project-detail-root"></main>
+    </div>
+
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+      <div class="lightbox-backdrop" data-lightbox-close></div>
+      <div class="lightbox-shell" role="dialog" aria-modal="true" aria-label="Vista ampliada">
+        <button class="lightbox-close" type="button" aria-label="Cerrar" data-lightbox-close>
+          &times;
+        </button>
+        <button class="lightbox-nav lightbox-prev" type="button" aria-label="Anterior">
+          &lsaquo;
+        </button>
+        <div class="lightbox-stage" id="lightbox-stage"></div>
+        <button class="lightbox-nav lightbox-next" type="button" aria-label="Siguiente">
+          &rsaquo;
+        </button>
+        <p class="lightbox-caption" id="lightbox-caption"></p>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

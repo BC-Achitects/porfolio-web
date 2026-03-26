@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "type": "image",
+      "src": "./images/project1/persp-1.png",
+      "caption": "Mock 01",
+      "alt": "Imagen mock 01"
+    },
+    {
+      "type": "image",
+      "src": "./images/project1/vista.jpg",
+      "caption": "Mock 02",
+      "alt": "Imagen mock 02"
+    },
+    {
+      "type": "image",
+      "src": "./images/project1/planta-alta.jpg",
+      "caption": "Mock 03",
+      "alt": "Imagen mock 03"
+    }
+  ]
+}

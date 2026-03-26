@@ -1,0 +1,522 @@
+{
+  "projects": [
+    {
+      "slug": "polideportivo",
+      "title": "Polideportivo",
+      "year": "2024",
+      "type": "Arquitectura deportiva",
+      "location": "Fram, Paraguay",
+      "summary": "Infraestructura deportiva como dispositivo urbano que organiza, concentra y activa la vida colectiva en Fram, integrando deporte, espacio público y territorio.",
+      "narrative": {
+        "definition": "Infraestructura deportiva concebida como un nodo urbano capaz de concentrar actividad, ordenar el conjunto y activar la vida colectiva en Fram.",
+        "justification": "El proyecto responde a la dispersión y limitación de la infraestructura deportiva existente mediante un equipamiento único que optimiza recursos, mejora la capacidad de uso y fortalece la dimensión pública del deporte.",
+        "idea": "El conjunto se organiza a partir de un volumen principal que concentra el programa deportivo, envuelto por una estructura ligera que define su identidad. A partir de esta pieza, se construye un sistema de espacios exteriores que se adaptan a la topografía y articulan recorridos, integrando edificio y paisaje."
+      },
+      "previewType": "Arquitectura deportiva",
+      "previewDescription": "Propuesta académica de un polideportivo multimodal para la ciudad de Fram, integrada a un complejo deportivo de mayor escala.",
+      "technicalData": [
+        {
+          "label": "Año",
+          "value": "2024"
+        },
+        {
+          "label": "Tipo",
+          "value": "Arquitectura deportiva"
+        },
+        {
+          "label": "Ubicación",
+          "value": "Fram, Paraguay"
+        },
+        {
+          "label": "Estado",
+          "value": "Proyecto académico"
+        }
+      ],
+      "hero": {
+        "type": "image",
+        "src": "./images/project1/portada.png",
+        "caption": "",
+        "alt": "Portada del proyecto Polideportivo"
+      },
+      "sections": [
+        {
+          "id": "process",
+          "title": "Proceso de diseño",
+          "items": [
+            {
+              "type": "image",
+              "src": "./images/project1/ubicación.jpg",
+              "caption": "Ubicación",
+              "classes": "process-block span-4",
+              "noteClasses": "media-note-stacked",
+              "noteText": "El proyecto se localiza en un sector estratégico de Fram, vinculado a la expansión urbana y a las principales vías de acceso."
+            },
+            {
+              "type": "image",
+              "src": "./images/project1/grafico-1.jpg",
+              "caption": "Lectura del sitio",
+              "classes": "process-block span-4",
+              "noteClasses": "media-note-stacked",
+              "noteText": "El terreno presenta condicionantes naturales como topografía, escorrentías y vegetación existente, que definen las áreas aptas de ocupación."
+            },
+            {
+              "type": "image",
+              "src": "./images/project1/implantación.jpg",
+              "caption": "Implantación",
+              "classes": "process-block span-4",
+              "noteClasses": "media-note-stacked",
+              "noteText": "La propuesta concentra el programa en las zonas más estables del terreno y libera el resto del sitio para espacios abiertos vinculados al paisaje."
+            }
+          ]
+        },
+        {
+          "id": "project",
+          "title": "Proyecto arquitectónico",
+          "items": [
+            {
+              "type": "image",
+              "src": "./images/project1/planta-baja.jpg",
+              "caption": "Planta baja",
+              "classes": "drawing-block natural-block wide-block span-12",
+              "noteTitle": "Organización",
+              "noteText": "La planta baja organiza accesos, circulaciones y programas principales en relación directa con el espacio público."
+            },
+            {
+              "type": "image",
+              "src": "./images/project1/planta-alta.jpg",
+              "caption": "Planta alta",
+              "classes": "drawing-block natural-block wide-block span-12",
+              "noteTitle": "Programa",
+              "noteText": "El nivel superior concentra los espacios deportivos principales dentro de un volumen claro y compacto."
+            },
+            {
+              "type": "image",
+              "src": "./images/project1/corte.jpg",
+              "caption": "Corte",
+              "classes": "drawing-block natural-block wide-block span-12",
+              "noteTitle": "Sección",
+              "noteText": "El corte evidencia la relación entre estructura, envolvente y espacio interior, así como la escala del edificio."
+            }
+          ]
+        },
+        {
+          "id": "space",
+          "title": "Espacio público y recorridos",
+          "items": [
+            {
+              "type": "image",
+              "src": "./images/project1/persp-3.png",
+              "caption": "Espacio exterior",
+              "classes": "render-block natural-block span-6",
+              "noteTitle": "Paisaje",
+              "noteText": "El proyecto incorpora un sistema de espacios exteriores que articulan recorridos, áreas de permanencia y relación con el paisaje."
+            },
+            {
+              "type": "image",
+              "src": "./images/project1/persp-2.png",
+              "caption": "Vista general",
+              "classes": "render-block natural-block span-6",
+              "noteTitle": "Sistema",
+              "noteText": "Los espacios abiertos extienden la actividad deportiva más allá del edificio, integrando arquitectura y territorio."
+            }
+          ]
+        }
+      ],
+      "finalGallery": [
+        {
+          "type": "image",
+          "src": "./images/project1/persp-1.png",
+          "caption": "Perspectiva exterior 01",
+          "alt": "Perspectiva exterior 1 del Polideportivo"
+        },
+        {
+          "type": "image",
+          "src": "./images/project1/persp-2.png",
+          "caption": "Perspectiva exterior 02",
+          "alt": "Perspectiva exterior 2 del Polideportivo"
+        },
+        {
+          "type": "image",
+          "src": "./images/project1/persp-3.png",
+          "caption": "Perspectiva exterior 03",
+          "alt": "Perspectiva exterior 3 del Polideportivo"
+        },
+        {
+          "type": "image",
+          "src": "./images/project1/vista.jpg",
+          "caption": "Vista general",
+          "alt": "Vista general del Polideportivo"
+        },
+        {
+          "type": "image",
+          "src": "./images/project1/planta-alta.jpg",
+          "caption": "Planta alta",
+          "alt": "Planta alta del Polideportivo"
+        },
+        {
+          "type": "image",
+          "src": "./images/project1/implantaci%C3%B3n.jpg",
+          "caption": "Implantación",
+          "alt": "Implantación del Polideportivo"
+        },
+        {
+          "type": "image",
+          "src": "./images/project1/detalle-1.jpg",
+          "caption": "Detalle 01",
+          "alt": "Detalle 1 del Polideportivo"
+        },
+        {
+          "type": "image",
+          "src": "./images/project1/detalle-2.jpg",
+          "caption": "Detalle 02",
+          "alt": "Detalle 2 del Polideportivo"
+        }
+      ]
+    },
+    {
+      "slug": "barrio-modelo",
+      "title": "Barrio Modelo",
+      "year": "2025",
+      "type": "Urbanismo",
+      "location": "Paraguay",
+      "summary": "Propuesta académica de urbanismo orientada a recuperar la escala humana, mejorar la conectividad peatonal y reorganizar la relación entre espacio público, vivienda y paisaje dentro de una estructura barrial más clara y accesible.",
+      "previewType": "Urbanismo",
+      "previewDescription": "Propuesta académica de diseño urbano enfocada en recuperar la escala humana, fortalecer el espacio público y mejorar la cohesión barrial.",
+      "technicalData": [
+        {
+          "label": "Año",
+          "value": "2025"
+        },
+        {
+          "label": "Tipo",
+          "value": "Urbanismo"
+        },
+        {
+          "label": "Ubicación",
+          "value": "Paraguay"
+        },
+        {
+          "label": "Estado",
+          "value": "Proyecto académico"
+        }
+      ],
+      "hero": {
+        "type": "image",
+        "src": "./images/project2/m-scale/portada-m.jpg",
+        "caption": "",
+        "alt": "Portada inicial del proyecto Barrio Modelo"
+      },
+      "previewHero": {
+        "type": "image",
+        "src": "./images/project2/s-scale/portada-s.jpg",
+        "caption": "",
+        "alt": "Portada del proyecto Barrio Modelo"
+      },
+      "sections": [
+        {
+          "id": "m-scale",
+          "title": "Lectura territorial",
+          "items": [
+            {
+              "type": "image",
+              "src": "./images/project2/m-scale/Topograf%C3%ADa-Superficies.jpg",
+              "caption": "Topografía y superficies",
+              "alt": "Topografía y superficies",
+              "classes": "span-6 m-scale-block",
+              "noteClasses": "media-note-stacked",
+              "noteTitle": "Topografía",
+              "noteText": "El territorio está condicionado por la topografía, el arroyo y grandes superficies naturales."
+            },
+            {
+              "type": "image",
+              "src": "./images/project2/m-scale/ecosistemas.jpg",
+              "caption": "Ecosistemas",
+              "alt": "Ecosistemas",
+              "classes": "span-6 m-scale-block",
+              "noteTitle": "Ecosistemas",
+              "noteText": "La vegetación y los corredores naturales configuran una estructura ambiental continua.",
+              "noteClasses": "media-note-stacked"
+            },
+            {
+              "type": "image",
+              "src": "./images/project2/m-scale/Usos-Densidad.jpg",
+              "caption": "Usos y densidad",
+              "alt": "Usos y densidad",
+              "classes": "span-6 m-scale-block",
+              "noteClasses": "media-note-stacked",
+              "noteTitle": "Usos",
+              "noteText": "El tejido es disperso, con baja densidad y fragmentación funcional."
+            },
+            {
+              "type": "image",
+              "src": "./images/project2/m-scale/Flujos.jpg",
+              "caption": "Flujos",
+              "alt": "Flujos",
+              "classes": "span-6 m-scale-block",
+              "noteClasses": "media-note-stacked",
+              "noteTitle": "Flujos",
+              "noteText": "La movilidad depende de una vía principal, concentrando accesos en el hospital."
+            },
+            {
+              "type": "image",
+              "src": "./images/project2/m-scale/Imagen-Urbana.jpg",
+              "caption": "Imagen urbana",
+              "alt": "Imagen urbana",
+              "classes": "span-12 m-scale-block",
+              "noteTitle": "Imagen urbana",
+              "noteText": "El hospital actúa como hito dentro de un entorno sin estructura urbana consolidada."
+            }
+          ],
+          "outroTitle": "Diagnóstico",
+          "outroText": "El sector evidencia un territorio en formación, con alto potencial de consolidación a partir de una nueva centralidad urbana.",
+          "outroVariant": "definition"
+        },
+        {
+          "id": "s-scale",
+          "title": "Propuesta urbana",
+          "items": [
+            {
+              "type": "image",
+              "src": "./images/project2/s-scale/portada-s.jpg",
+              "caption": "Portada escala S",
+              "alt": "Portada de la escala S de Barrio Modelo",
+              "classes": "drawing-block natural-block wide-block span-12"
+            },
+            {
+              "type": "image",
+              "src": "./images/project2/s-scale/axonometria1.jpg",
+              "caption": "Axonometría general",
+              "alt": "Axonometría general de Barrio Modelo",
+              "classes": "detail-block span-6",
+              "noteTitle": "Estructura",
+              "noteText": "La propuesta organiza el territorio mediante un sistema de manzanas mixtas y un corredor verde central."
+            },
+            {
+              "type": "image",
+              "src": "./images/project2/s-scale/axonometria2.jpg",
+              "caption": "Despiece volumétrico",
+              "alt": "Despiece volumétrico de Barrio Modelo",
+              "classes": "detail-block span-6",
+              "noteTitle": "Configuración",
+              "noteText": "Las manzanas incorporan patios comunitarios y transiciones entre lo público y lo privado."
+            },
+            {
+              "type": "image",
+              "src": "./images/project2/s-scale/planta-general.jpg",
+              "caption": "Planta general",
+              "alt": "Planta general de Barrio Modelo",
+              "classes": "drawing-block natural-block wide-block span-12",
+              "noteTitle": "Espacio público",
+              "noteText": "Los espacios colectivos estructuran la vida urbana y activan el conjunto."
+            },
+            {
+              "type": "image",
+              "src": "./images/project2/s-scale/corte-logitudinal.jpg",
+              "caption": "Corte longitudinal",
+              "alt": "Corte longitudinal de Barrio Modelo",
+              "classes": "detail-block panorama-block span-6"
+            },
+            {
+              "type": "image",
+              "src": "./images/project2/s-scale/corte-transversal.jpg",
+              "caption": "Corte transversal",
+              "alt": "Corte transversal de Barrio Modelo",
+              "classes": "detail-block panorama-block span-6"
+            }
+          ],
+          "outroTitle": "Síntesis",
+          "outroText": "La propuesta consolida una centralidad urbana articulando movilidad, paisaje y usos mixtos."
+        },
+        {
+          "id": "cris-work",
+          "title": "Desarrollo arquitectónico",
+          "items": [
+            {
+              "type": "image",
+              "src": "./images/project2/cris-work/ubi-cris.jpg",
+              "caption": "Implantación",
+              "alt": "Implantación urbana de Barrio Modelo",
+              "classes": "project-sequence-item span-3"
+            },
+            {
+              "type": "image",
+              "src": "./images/project2/cris-work/planta-baja.jpg",
+              "caption": "Planta baja",
+              "alt": "Planta baja del desarrollo arquitectónico de Barrio Modelo",
+              "classes": "project-sequence-item span-3"
+            },
+            {
+              "type": "image",
+              "src": "./images/project2/cris-work/planta-tipo.jpg",
+              "caption": "Planta tipo",
+              "alt": "Planta tipo del desarrollo arquitectónico de Barrio Modelo",
+              "classes": "project-sequence-item span-3"
+            },
+            {
+              "type": "image",
+              "src": "./images/project2/cris-work/corte.jpg",
+              "caption": "Corte",
+              "alt": "Corte del desarrollo arquitectónico de Barrio Modelo",
+              "classes": "project-sequence-item span-3"
+            },
+            {
+              "type": "image",
+              "src": "./images/project2/cris-work/persp-cris.jpg",
+              "caption": "Vista urbana",
+              "alt": "Vista urbana principal de Barrio Modelo",
+              "classes": "project-sequence-item span-3"
+            }
+          ],
+          "gridClass": "project-sequence-grid"
+        }
+      ],
+      "finalGallery": [
+        {
+          "type": "image",
+          "src": "./images/project2/cris-work/persp-cris.jpg",
+          "caption": "Vista urbana principal",
+          "alt": "Vista urbana principal de Barrio Modelo"
+        },
+        {
+          "type": "image",
+          "src": "./images/project2/s-scale/axonometria1.jpg",
+          "caption": "Axonometría general",
+          "alt": "Axonometría general de Barrio Modelo"
+        },
+        {
+          "type": "image",
+          "src": "./images/project2/s-scale/axonometria2.jpg",
+          "caption": "Despiece volumétrico",
+          "alt": "Despiece volumétrico de Barrio Modelo"
+        },
+        {
+          "type": "image",
+          "src": "./images/project2/cris-work/planta-baja.jpg",
+          "caption": "Planta baja",
+          "alt": "Planta baja del desarrollo arquitectónico de Barrio Modelo"
+        }
+      ],
+      "narrative": {
+        "definition": "Territorio suburbano en transición, estructurado por la presencia del hospital como nuevo nodo urbano, en un contexto de baja densidad y fragmentación del tejido.",
+        "justification": "El área presenta un desajuste entre la escala del equipamiento sanitario y la fragilidad de su entorno inmediato, con carencias de infraestructura y espacio público.",
+        "idea": "La propuesta entiende el hospital como catalizador de una nueva centralidad urbana, capaz de articular movilidad, paisaje y usos mixtos."
+      }
+    },
+    {
+      "slug": "consultorio-psicoterapia",
+      "disabled": true,
+      "title": "Consultorio de Psicoterapia",
+      "year": "2025",
+      "type": "Interiorismo",
+      "location": "Encarnación, Paraguay",
+      "summary": "Pagina del proyecto en construccion. Proximamente se incorporaran imagenes, proceso y definicion espacial.",
+      "previewType": "Interiorismo",
+      "previewDescription": "Pagina del proyecto en construccion.",
+      "technicalData": [
+        {
+          "label": "Año",
+          "value": "2025"
+        },
+        {
+          "label": "Tipo",
+          "value": "Interiorismo"
+        },
+        {
+          "label": "Ubicación",
+          "value": "Encarnación, Paraguay"
+        },
+        {
+          "label": "Estado",
+          "value": "Proximamente"
+        }
+      ],
+      "hero": {
+        "type": "image",
+        "src": "./images/project3/portada.jpg",
+        "alt": "Portada del proyecto 3",
+        "caption": ""
+      },
+      "sections": [
+        {
+          "id": "process",
+          "title": "Proceso",
+          "items": [
+            {
+              "type": "placeholder",
+              "caption": "Organización espacial",
+              "placeholderText": "Diagrama",
+              "placeholderVariant": "placeholder-drawing-panel",
+              "classes": "process-block span-4"
+            },
+            {
+              "type": "placeholder",
+              "caption": "Secuencia interior",
+              "placeholderText": "Concepto",
+              "placeholderVariant": "placeholder-drawing-panel",
+              "classes": "process-block span-8"
+            }
+          ]
+        },
+        {
+          "id": "renders",
+          "title": "Renders",
+          "gridClass": "renders-grid",
+          "items": [
+            {
+              "type": "placeholder",
+              "caption": "Vista general",
+              "placeholderText": "Render 01",
+              "classes": "render-block triple-render span-4"
+            },
+            {
+              "type": "placeholder",
+              "caption": "Atmósfera interior",
+              "placeholderText": "Render 02",
+              "classes": "render-block triple-render span-4"
+            },
+            {
+              "type": "placeholder",
+              "caption": "Detalle material",
+              "placeholderText": "Render 03",
+              "classes": "render-block triple-render span-4"
+            }
+          ]
+        },
+        {
+          "id": "drawings",
+          "title": "Dibujos",
+          "items": [
+            {
+              "type": "placeholder",
+              "caption": "Planta del proyecto",
+              "placeholderText": "Planta",
+              "placeholderVariant": "placeholder-drawing-panel",
+              "classes": "drawing-block natural-block wide-block span-12"
+            },
+            {
+              "type": "placeholder",
+              "caption": "Corte espacial",
+              "placeholderText": "Corte",
+              "placeholderVariant": "placeholder-drawing-panel",
+              "classes": "drawing-block natural-block wide-block span-12"
+            }
+          ]
+        },
+        {
+          "id": "details",
+          "title": "Detalles",
+          "items": [
+            {
+              "type": "placeholder",
+              "caption": "Materialidad y mobiliario",
+              "placeholderText": "Detalle",
+              "placeholderVariant": "placeholder-drawing-panel",
+              "classes": "detail-block span-6"
+            }
+          ]
+        }
+      ],
+      "finalGallery": []
+    }
+  ]
+}
