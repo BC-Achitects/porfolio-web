@@ -101,7 +101,7 @@ function renderProjectCard(project) {
   const tag = accessible ? "a" : "div";
   const href = accessible ? ` href="./project.html?slug=${encodeURIComponent(project.slug)}"` : "";
   const extraAttrs = accessible ? "" : ` aria-disabled="true"`;
-  const cta = accessible ? "Abrir proyecto" : "Proximamente";
+  const cta = accessible ? "Abrir proyecto" : "Próximamente";
 
   return `
     <${tag} class="project-card"${href}${extraAttrs}>
@@ -192,17 +192,11 @@ function renderMediaFigure(item) {
         ${fullscreenControl}
         ${caption}
       </figure>
-    `;
+  `;
 }
 
-function renderMediaCard(item) {
-  const figure = renderMediaFigure(item);
-
-  if (!item.noteTitle && !item.noteText && !item.noteIntro && !item.noteList?.length && !item.noteOutro) {
-    return figure;
-  }
-
-  const noteBody = [
+function renderMediaNoteBody(item) {
+  return [
     item.noteIntro ? `<p class="media-note-text">${escapeHtml(item.noteIntro)}</p>` : "",
     item.noteList?.length
       ? `
@@ -214,6 +208,16 @@ function renderMediaCard(item) {
     item.noteOutro ? `<p class="media-note-text media-note-text-outro">${escapeHtml(item.noteOutro)}</p>` : "",
     !item.noteIntro && !item.noteList?.length && item.noteText ? `<p class="media-note-text">${escapeHtml(item.noteText)}</p>` : ""
   ].join("");
+}
+
+function renderMediaCard(item) {
+  const figure = renderMediaFigure(item);
+
+  if (!item.noteTitle && !item.noteText && !item.noteIntro && !item.noteList?.length && !item.noteOutro) {
+    return figure;
+  }
+
+  const noteBody = renderMediaNoteBody(item);
 
   return `
     <article class="media-note-card ${(item.classes || "").trim()} ${(item.noteClasses || "").trim()}">
@@ -228,9 +232,81 @@ function renderMediaCard(item) {
   `;
 }
 
+function renderEditorialSequenceSection(section) {
+  const sectionClass = section.sectionClass ? ` ${section.sectionClass}` : "";
+  const shellStyles = [
+    section.sequenceWidth ? `--editorial-sequence-media-width:${section.sequenceWidth}` : "",
+    section.sequenceHeight ? `--editorial-sequence-media-height:${section.sequenceHeight}` : "",
+    section.sequenceTextWidth ? `--editorial-sequence-text-width:${section.sequenceTextWidth}` : ""
+  ].filter(Boolean).join(";");
+  const header = section.title
+    ? `
+      <div class="board-section-head">
+        <h2>${escapeHtml(section.title)}</h2>
+      </div>
+    `
+    : "";
+  const outroClass = section.outroVariant ? ` board-section-outro-${section.outroVariant}` : "";
+  const outro = section.outroTitle || section.outroText
+    ? `
+      <div class="board-section-outro${outroClass}">
+        ${section.outroTitle ? `<h3>${escapeHtml(section.outroTitle)}</h3>` : ""}
+        ${section.outroText ? `<p>${escapeHtml(section.outroText)}</p>` : ""}
+      </div>
+    `
+    : "";
+  const slides = section.items.map((item, index) => {
+    const figure = renderMediaFigure({
+      ...item,
+      lightboxId: `${section.id || "sequence"}-${index}`,
+      classes: `${item.classes || ""} editorial-sequence-figure`.trim()
+    });
+    const noteBody = renderMediaNoteBody(item);
+    const slideTitle = item.noteTitle || item.caption || `Lamina ${index + 1}`;
+
+    return `
+      <article
+        class="editorial-sequence-slide${index === 0 ? " is-active" : ""}"
+        data-editorial-slide
+        aria-hidden="${index === 0 ? "false" : "true"}"
+      >
+        <div class="editorial-sequence-media">
+          ${figure}
+        </div>
+        <div class="editorial-sequence-copy">
+          <p class="editorial-sequence-index">${String(index + 1).padStart(2, "0")}</p>
+          <h3 class="editorial-sequence-title">${escapeHtml(slideTitle)}</h3>
+          ${noteBody || (item.caption ? `<p class="media-note-text">${escapeHtml(item.caption)}</p>` : "")}
+        </div>
+      </article>
+    `;
+  }).join("");
+
+  return `
+    <section class="board-section editorial-sequence-section${sectionClass}">
+      ${header}
+      <div class="editorial-sequence-shell" ${shellStyles ? `style="${shellStyles}"` : ""} data-editorial-sequence tabindex="0" aria-label="${escapeHtml(section.title || "Secuencia editorial")}">
+        <div class="editorial-sequence-stage">
+          ${slides}
+        </div>
+        <div class="editorial-sequence-controls">
+          <button class="editorial-sequence-arrow" type="button" data-editorial-prev aria-label="Anterior">&#9664;</button>
+          <p class="editorial-sequence-counter"><span data-editorial-current>1</span>/<span data-editorial-total>${section.items.length}</span></p>
+          <button class="editorial-sequence-arrow" type="button" data-editorial-next aria-label="Siguiente">&#9654;</button>
+        </div>
+      </div>
+      ${outro}
+    </section>
+  `;
+}
+
 function renderSection(section) {
   if (!section?.items?.length) {
     return "";
+  }
+
+  if (section.layout === "editorial-sequence") {
+    return renderEditorialSequenceSection(section);
   }
 
   const items = section.items.map(renderMediaCard).join("");
@@ -265,6 +341,7 @@ function renderSection(section) {
 }
 
 function renderHero(hero) {
+  const heroStyle = hero.height ? ` style="--project-hero-height:${escapeHtml(hero.height)}"` : "";
   const heroNote = hero.note
     ? `
       <div class="hero-note-panel">
@@ -309,6 +386,7 @@ function renderHero(hero) {
           <button
             class="media-button"
             type="button"
+            ${heroStyle}
             data-gallery-item
             data-gallery-id="hero-image"
             data-type="${hero.type}"
@@ -1135,6 +1213,65 @@ function setupInfiniteCarousels() {
   });
 }
 
+function setupEditorialSequences() {
+  const sequences = Array.from(document.querySelectorAll("[data-editorial-sequence]"));
+
+  sequences.forEach((sequence) => {
+    const slides = Array.from(sequence.querySelectorAll("[data-editorial-slide]"));
+    const current = sequence.querySelector("[data-editorial-current]");
+
+    if (slides.length < 2) {
+      return;
+    }
+
+    let activeIndex = 0;
+
+    function render() {
+      slides.forEach((slide, index) => {
+        const isActive = index === activeIndex;
+        slide.classList.toggle("is-active", isActive);
+        slide.setAttribute("aria-hidden", isActive ? "false" : "true");
+      });
+
+      if (current) {
+        current.textContent = String(activeIndex + 1);
+      }
+    }
+
+    function step(offset) {
+      activeIndex = (activeIndex + offset + slides.length) % slides.length;
+      render();
+    }
+
+    sequence.addEventListener("click", (event) => {
+      const prev = event.target.closest("[data-editorial-prev]");
+      if (prev) {
+        step(-1);
+        return;
+      }
+
+      const next = event.target.closest("[data-editorial-next]");
+      if (next) {
+        step(1);
+      }
+    });
+
+    sequence.addEventListener("keydown", (event) => {
+      if (event.key === "ArrowLeft") {
+        event.preventDefault();
+        step(-1);
+      }
+
+      if (event.key === "ArrowRight") {
+        event.preventDefault();
+        step(1);
+      }
+    });
+
+    render();
+  });
+}
+
 function renderError(target) {
   if (!target) {
     return;
@@ -1202,6 +1339,7 @@ async function init() {
 
     document.title = `${project.title} | Cristhian Benitez`;
     container.outerHTML = renderProjectDetail(project);
+    setupEditorialSequences();
     setupInfiniteCarousels();
     setupLightbox();
   }

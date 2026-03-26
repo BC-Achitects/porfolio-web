@@ -178,7 +178,7 @@
       "title": "Barrio Modelo",
       "year": "2025",
       "type": "Urbanismo",
-      "location": "Paraguay",
+      "location": "Encarnación, Paraguay",
       "summary": "Propuesta académica de urbanismo orientada a recuperar la escala humana, mejorar la conectividad peatonal y reorganizar la relación entre espacio público, vivienda y paisaje dentro de una estructura barrial más clara y accesible.",
       "previewType": "Urbanismo",
       "previewDescription": "Propuesta académica de diseño urbano enfocada en recuperar la escala humana, fortalecer el espacio público y mejorar la cohesión barrial.",
@@ -193,7 +193,7 @@
         },
         {
           "label": "Ubicación",
-          "value": "Paraguay"
+          "value": "Encarnación, Paraguay"
         },
         {
           "label": "Estado",
@@ -204,7 +204,8 @@
         "type": "image",
         "src": "./images/project2/m-scale/portada-m.jpg",
         "caption": "",
-        "alt": "Portada inicial del proyecto Barrio Modelo"
+        "alt": "Portada inicial del proyecto Barrio Modelo",
+        "height": "86vh"
       },
       "previewHero": {
         "type": "image",
@@ -216,6 +217,10 @@
         {
           "id": "m-scale",
           "title": "Lectura territorial",
+          "layout": "editorial-sequence",
+          "sequenceWidth": "820px",
+          "sequenceHeight": "300px",
+          "sequenceTextWidth": "620px",
           "items": [
             {
               "type": "image",
@@ -284,24 +289,6 @@
             },
             {
               "type": "image",
-              "src": "./images/project2/s-scale/axonometria1.jpg",
-              "caption": "Axonometría general",
-              "alt": "Axonometría general de Barrio Modelo",
-              "classes": "detail-block span-6",
-              "noteTitle": "Estructura",
-              "noteText": "La propuesta organiza el territorio mediante un sistema de manzanas mixtas y un corredor verde central."
-            },
-            {
-              "type": "image",
-              "src": "./images/project2/s-scale/axonometria2.jpg",
-              "caption": "Despiece volumétrico",
-              "alt": "Despiece volumétrico de Barrio Modelo",
-              "classes": "detail-block span-6",
-              "noteTitle": "Configuración",
-              "noteText": "Las manzanas incorporan patios comunitarios y transiciones entre lo público y lo privado."
-            },
-            {
-              "type": "image",
               "src": "./images/project2/s-scale/planta-general.jpg",
               "caption": "Planta general",
               "alt": "Planta general de Barrio Modelo",
@@ -311,17 +298,35 @@
             },
             {
               "type": "image",
+              "src": "./images/project2/s-scale/axonometria1.jpg",
+              "caption": "Bloque sur",
+              "alt": "Bloque sur de Barrio Modelo",
+              "classes": "detail-block span-6",
+              "noteTitle": "Estructura",
+              "noteText": "La propuesta organiza el territorio mediante un sistema de manzanas mixtas y un corredor verde central."
+            },
+            {
+              "type": "image",
+              "src": "./images/project2/s-scale/axonometria2.jpg",
+              "caption": "Bloque norte",
+              "alt": "Bloque norte de Barrio Modelo",
+              "classes": "detail-block span-6",
+              "noteTitle": "Configuración",
+              "noteText": "Las manzanas incorporan patios comunitarios y transiciones entre lo público y lo privado."
+            },
+            {
+              "type": "image",
               "src": "./images/project2/s-scale/corte-logitudinal.jpg",
               "caption": "Corte longitudinal",
               "alt": "Corte longitudinal de Barrio Modelo",
-              "classes": "detail-block panorama-block span-6"
+              "classes": "detail-block panorama-block span-12"
             },
             {
               "type": "image",
               "src": "./images/project2/s-scale/corte-transversal.jpg",
               "caption": "Corte transversal",
               "alt": "Corte transversal de Barrio Modelo",
-              "classes": "detail-block panorama-block span-6"
+              "classes": "detail-block panorama-block span-12"
             }
           ],
           "outroTitle": "Síntesis",
@@ -373,27 +378,39 @@
       "finalGallery": [
         {
           "type": "image",
-          "src": "./images/project2/cris-work/persp-cris.jpg",
-          "caption": "Vista urbana principal",
-          "alt": "Vista urbana principal de Barrio Modelo"
-        },
-        {
-          "type": "image",
           "src": "./images/project2/s-scale/axonometria1.jpg",
-          "caption": "Axonometría general",
-          "alt": "Axonometría general de Barrio Modelo"
+          "caption": "Bloque sur",
+          "alt": "Bloque sur de Barrio Modelo"
         },
         {
           "type": "image",
           "src": "./images/project2/s-scale/axonometria2.jpg",
-          "caption": "Despiece volumétrico",
-          "alt": "Despiece volumétrico de Barrio Modelo"
+          "caption": "Bloque norte",
+          "alt": "Bloque norte de Barrio Modelo"
         },
         {
           "type": "image",
           "src": "./images/project2/cris-work/planta-baja.jpg",
           "caption": "Planta baja",
           "alt": "Planta baja del desarrollo arquitectónico de Barrio Modelo"
+        },
+        {
+          "type": "image",
+          "src": "./images/project2/cris-work/planta-tipo.jpg",
+          "caption": "Planta tipo",
+          "alt": "Planta tipo del desarrollo arquitectónico de Barrio Modelo"
+        },
+        {
+          "type": "image",
+          "src": "./images/project2/cris-work/corte.jpg",
+          "caption": "Corte",
+          "alt": "Corte del desarrollo arquitectónico de Barrio Modelo"
+        },
+        {
+          "type": "image",
+          "src": "./images/project2/cris-work/persp-cris.jpg",
+          "caption": "Vista urbana principal",
+          "alt": "Vista urbana principal de Barrio Modelo"
         }
       ],
       "narrative": {
@@ -409,9 +426,9 @@
       "year": "2025",
       "type": "Interiorismo",
       "location": "Encarnación, Paraguay",
-      "summary": "Pagina del proyecto en construccion. Proximamente se incorporaran imagenes, proceso y definicion espacial.",
+      "summary": "Página del proyecto en construcción. Próximamente se incorporarán imágenes, proceso y definición espacial.",
       "previewType": "Interiorismo",
-      "previewDescription": "Pagina del proyecto en construccion.",
+      "previewDescription": "Página del proyecto en construcción.",
       "technicalData": [
         {
           "label": "Año",
@@ -427,13 +444,13 @@
         },
         {
           "label": "Estado",
-          "value": "Proximamente"
+          "value": "Próximamente"
         }
       ],
       "hero": {
         "type": "image",
         "src": "./images/project3/portada.jpg",
-        "alt": "Portada del proyecto 3",
+        "alt": "Portada del proyecto Consultorio de Psicoterapia",
         "caption": ""
       },
       "sections": [

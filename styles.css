@@ -1079,8 +1079,10 @@ h1 {
 }
 
 .presentation-board .hero-block .media-element {
-  min-height: 86vh;
-  max-height: 1080px;
+  width: 100%;
+  height: auto;
+  min-height: 0;
+  max-height: min(var(--project-hero-height, 86vh), 1080px);
   object-fit: contain;
 }
 
@@ -1374,6 +1376,136 @@ h1 {
   margin-top: 6px;
 }
 
+.editorial-sequence-section {
+  gap: 18px;
+}
+
+.editorial-sequence-shell {
+  display: grid;
+  gap: 10px;
+  --editorial-sequence-media-width: 860px;
+  --editorial-sequence-media-height: 320px;
+  --editorial-sequence-text-width: 640px;
+  --editorial-sequence-copy-min-height: 110px;
+}
+
+.editorial-sequence-stage {
+  position: relative;
+}
+
+.editorial-sequence-slide {
+  display: none;
+  justify-items: center;
+  gap: 10px;
+  align-items: start;
+}
+
+.editorial-sequence-slide.is-active {
+  display: grid;
+}
+
+.editorial-sequence-media,
+.editorial-sequence-media .media-card,
+.editorial-sequence-media .editorial-sequence-figure {
+  min-width: 0;
+}
+
+.editorial-sequence-media {
+  width: min(100%, var(--editorial-sequence-media-width));
+}
+
+.editorial-sequence-media .media-button {
+  height: var(--editorial-sequence-media-height);
+  min-height: 0;
+  background: transparent;
+  border: 0;
+  padding: 0;
+}
+
+.editorial-sequence-media .media-element {
+  width: 100%;
+  height: 100%;
+  max-height: none;
+  object-fit: contain;
+}
+
+.editorial-sequence-media .media-caption {
+  display: none;
+}
+
+.editorial-sequence-copy {
+  width: min(100%, var(--editorial-sequence-text-width));
+  min-height: var(--editorial-sequence-copy-min-height);
+  border-top: 1px solid var(--line);
+  padding-top: 8px;
+  align-self: start;
+  justify-self: center;
+  text-align: center;
+}
+
+.editorial-sequence-index {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.editorial-sequence-title {
+  margin-top: 6px;
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.editorial-sequence-copy .media-note-text,
+.editorial-sequence-copy .media-note-list {
+  max-width: 58ch;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+.editorial-sequence-copy .media-note-text {
+  margin-top: 8px;
+  font-size: 0.88rem;
+  line-height: 1.6;
+}
+
+.editorial-sequence-copy .media-note-list {
+  padding-left: 0;
+  list-style-position: inside;
+}
+
+.editorial-sequence-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.editorial-sequence-arrow {
+  width: 36px;
+  height: 36px;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  font-size: 1.2rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.editorial-sequence-counter {
+  margin: 0;
+  min-width: 56px;
+  text-align: center;
+  font-size: 0.84rem;
+  font-variant-numeric: tabular-nums;
+}
+
 .compact-gallery-section {
   border-top: 1px solid var(--line);
   padding-top: 24px;
@@ -1486,7 +1618,16 @@ h1 {
   transition: opacity 180ms ease, transform 180ms ease, background-color 180ms ease;
 }
 
+.media-fullscreen-button span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+
 .media-fullscreen-button svg {
+  display: block;
   width: 18px;
   height: 18px;
   stroke: currentColor;
@@ -1494,6 +1635,7 @@ h1 {
   fill: none;
   stroke-linecap: round;
   stroke-linejoin: round;
+  transform: translate(0.5px, 0.5px);
 }
 
 .compact-gallery-item.is-active .media-fullscreen-button,
@@ -1718,6 +1860,11 @@ h1 {
     gap: 14px;
   }
 
+  .editorial-sequence-slide {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
   .media-note-card.media-note-reverse .media-note-figure,
   .media-note-card.media-note-reverse .media-note-copy {
     order: initial;
@@ -1762,6 +1909,10 @@ h1 {
   .presentation-board .project-sequence-item .media-button {
     min-height: 160px;
     height: 160px;
+  }
+
+  .editorial-sequence-media .media-button {
+    height: 180px;
   }
 
   .presentation-board .natural-block .media-button,
